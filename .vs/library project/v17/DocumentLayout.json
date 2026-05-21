@@ -1,0 +1,421 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\library project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|c:\\users\\asus\\source\\repos\\library project\\library project\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Public\\Desktop\\library_archives_icon_123492.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\lendbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\returnbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\lendbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|c:\\users\\asus\\onedrive - royal university of phnom penh\\documents\\school\\book.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|c:\\users\\asus\\onedrive - royal university of phnom penh\\documents\\school\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\lendbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|c:\\users\\asus\\onedrive - royal university of phnom penh\\documents\\school\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|C:\\Users\\ASUS\\source\\repos\\library project\\library project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}|library project\\library project.csproj|solutionrelative:library project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 368,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "library_archives_icon_123492.ico - Icon [127x128, 32 bit, BMP]",
+              "DocumentMoniker": "C:\\Users\\Public\\Desktop\\library_archives_icon_123492.ico",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Public\\Desktop\\library_archives_icon_123492.ico",
+              "ToolTip": "C:\\Users\\Public\\Desktop\\library_archives_icon_123492.ico - Icon [127x128, 32 bit, BMP]",
+              "RelativeToolTip": "..\\..\\..\\..\\Public\\Desktop\\library_archives_icon_123492.ico - Icon [127x128, 32 bit, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-05-10T04:06:27.205Z",
+              "EditorCaption": " - Icon [127x128, 32 bit, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "author.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\author.cs",
+              "RelativeDocumentMoniker": "library project\\author.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\author.cs [Design]",
+              "RelativeToolTip": "library project\\author.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:03:37.733Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "lendbook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs",
+              "RelativeDocumentMoniker": "library project\\lendbook.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs [Design]",
+              "RelativeToolTip": "library project\\lendbook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T12:07:26.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "lendbook.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs",
+              "RelativeDocumentMoniker": "library project\\lendbook.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.cs",
+              "RelativeToolTip": "library project\\lendbook.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAiwHcBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:46:52.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.cs",
+              "RelativeDocumentMoniker": "library project\\Form1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.cs",
+              "RelativeToolTip": "library project\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T16:57:20.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "author.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\author.cs",
+              "RelativeDocumentMoniker": "library project\\author.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\author.cs",
+              "RelativeToolTip": "library project\\author.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAqwL4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:48:15.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "returnbook.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs",
+              "RelativeDocumentMoniker": "library project\\returnbook.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs",
+              "RelativeToolTip": "library project\\returnbook.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAowB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:12:50.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "returnbook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.Designer.cs",
+              "RelativeDocumentMoniker": "library project\\returnbook.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.Designer.cs",
+              "RelativeToolTip": "library project\\returnbook.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:12:42.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "book.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAwD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T07:44:35.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "book.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:22:09.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "library project\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.Designer.cs",
+              "RelativeToolTip": "library project\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:04:51.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Main.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.Designer.cs",
+              "RelativeDocumentMoniker": "library project\\Main.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.Designer.cs",
+              "RelativeToolTip": "library project\\Main.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:17:08.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Program.cs",
+              "RelativeDocumentMoniker": "library project\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Program.cs",
+              "RelativeToolTip": "library project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:00:35.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.cs",
+              "RelativeDocumentMoniker": "library project\\Main.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.cs [Design]",
+              "RelativeToolTip": "library project\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:51:20.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.cs",
+              "RelativeDocumentMoniker": "library project\\Main.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Main.cs",
+              "RelativeToolTip": "library project\\Main.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAWwDYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:18:00.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.cs",
+              "RelativeDocumentMoniker": "library project\\Form1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\Form1.cs [Design]",
+              "RelativeToolTip": "library project\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:44:41.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "library.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs",
+              "RelativeDocumentMoniker": "library project\\library.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs",
+              "RelativeToolTip": "library project\\library.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T02:30:13.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "library.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs",
+              "RelativeDocumentMoniker": "library project\\library.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\library.cs [Design]",
+              "RelativeToolTip": "library project\\library.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T02:21:30.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "publisher.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs",
+              "RelativeDocumentMoniker": "library project\\publisher.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs",
+              "RelativeToolTip": "library project\\publisher.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAwwKgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:16:03.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "returnbook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs",
+              "RelativeDocumentMoniker": "library project\\returnbook.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\returnbook.cs [Design]",
+              "RelativeToolTip": "library project\\returnbook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:38:05.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "publisher.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs",
+              "RelativeDocumentMoniker": "library project\\publisher.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\publisher.cs [Design]",
+              "RelativeToolTip": "library project\\publisher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:07:04.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "member.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs",
+              "RelativeDocumentMoniker": "library project\\member.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs [Design]",
+              "RelativeToolTip": "library project\\member.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T06:55:51.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "member.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs",
+              "RelativeDocumentMoniker": "library project\\member.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\member.cs",
+              "RelativeToolTip": "library project\\member.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwIQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T06:36:55.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "book.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive - Royal University of Phnom Penh\\Documents\\school\\book.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:31:51.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "lendbook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.Designer.cs",
+              "RelativeDocumentMoniker": "library project\\lendbook.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\library project\\library project\\lendbook.Designer.cs",
+              "RelativeToolTip": "library project\\lendbook.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:49:23.512Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

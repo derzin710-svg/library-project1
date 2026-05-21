@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "library project", "library project\library project.csproj", "{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "libeary setup", "libeary setup\libeary setup.vdproj", "{D58B1DA2-E5A9-8835-F659-CCAD0FEF9824}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8E55CDD-37E1-4C28-B38E-1322D7EC4A85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D58B1DA2-E5A9-8835-F659-CCAD0FEF9824}.Debug|Any CPU.ActiveCfg = Debug
+		{D58B1DA2-E5A9-8835-F659-CCAD0FEF9824}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14B5AB75-4929-4DF3-BA0B-C62D6CCEBA6C}
+	EndGlobalSection
+EndGlobal

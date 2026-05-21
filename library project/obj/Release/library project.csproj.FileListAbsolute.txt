@@ -1,0 +1,20 @@
+C:\Users\ASUS\source\repos\library project\library project\bin\Release\library project.exe.config
+C:\Users\ASUS\source\repos\library project\library project\bin\Release\library project.exe
+C:\Users\ASUS\source\repos\library project\library project\bin\Release\library project.pdb
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.csproj.AssemblyReference.cache
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.author.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.book.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.Form1.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.Form2.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.lendbook.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.library.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.Main.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.member.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.Properties.Resources.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.publisher.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library_project.returnbook.resources
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.csproj.GenerateResource.cache
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.exe
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.pdb
+C:\Users\ASUS\source\repos\library project\library project\obj\Release\library project.exe.config
